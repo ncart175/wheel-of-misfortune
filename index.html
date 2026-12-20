@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<meta name = "viewport" content = "width=device-width, initial-scale=1.0">
 <link rel="stylesheet" href="style.css">
 <title>WheelOfMisfortune</title>
 </head>
@@ -8,16 +9,25 @@
 
 <body>
 
-    <h1 id ="title">Wheel of Misfortune</h1>
+    <h1 id ="title">Spin the Wheel</h1>
+    
     <div id="wheel">
           <canvas width="550" height="550" id="myCanvas"></canvas>
         
     </div>
 
     <label>Enter Categories</label>
-    <div id = "field">
-        <input type = "text"></input> 
+    <div>
+        <input type = "text" id = "enterInput" placeholder="Enter Item/Category"></input>
+        <button onClick="addItem()" id="add">Add</button> 
     </div>
+
+    <div id = "spinColor">
+        <button onclick="startSpin(this)" id="spinBtn">Spin</button>
+        <button onclick="changeColor()">Change Color</button>
+    </div>
+
+
   
 
     

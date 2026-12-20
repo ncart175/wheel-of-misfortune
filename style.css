@@ -1,12 +1,58 @@
+body{
+    background-color: rgb(23, 22, 22);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color:rgb(255, 255, 255)
+}
 
-
-#field{
-    display: block;
+div{
     text-align: center;
 }
+
+#title{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-align: center;
+}
+
+#spinColor{
+    text-align: center;
+}
+
+button{
+    font-size: 12px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    padding: 10px;
+    border-radius: 10px;
+    background-color: rgb(255, 255, 255);
+}
+
+#spinBtn{
+    background-color: rgb(255, 255, 255);
+}
+
+#add{
+    padding: 5px;
+}
+
+
+
+
 label{
     display: block; 
     text-align: center;
+
+    border-style: solid;
+    border-color: rgb(255, 255, 255);
+    border-radius: 10px;
+
+    width: fit-content;
+    margin: 0 auto;
+    padding:5px;
+}
+
+#enterInput{
+    margin-top: 10px;
+    margin-bottom: 10px;
+    width: 200px;
 }
 
 
